@@ -1,0 +1,142 @@
+/* Reset + base styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+main {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #333;
+}
+
+/* Grid container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 5px; /* spacing between boxes */
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* Game cells */
+.box {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: 2px solid #333;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  border-radius: 20px;
+}
+
+.box:hover {
+  background: #f0f0f0;
+}
+/* Reset + base styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+main {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #333;
+}
+
+/* Grid container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 5px; /* spacing between boxes */
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* Game cells */
+.box {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: 2px solid #333;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+  transition: background 0.2s ease;
+}
+
+.box:hover {
+  background: #f0f0f0;
+}
+
+reset {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.reset:hover {
+  background: #555;
+
+} 
+
+.reset {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.reset:hover {
+  background: #555;
+}
+
