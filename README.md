@@ -17,11 +17,11 @@ Fully interactive using JavaScript DOM manipulation
 
 🛠️ Technologies Used
 
-HTML5 – Structure
+HTML – Structure
 
-CSS3 – Styling and layout
+CSS – Styling and layout
 
-JavaScript (ES6) – Game logic & DOM manipulation
+JavaScript – Game logic & DOM manipulation
 
 📸 Preview
 
